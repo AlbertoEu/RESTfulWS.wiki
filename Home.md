@@ -44,8 +44,8 @@ Y tiene los siguientes atributos y métodos:
 *     fullPath : String
 *     sizeBytes : long
 *     _link : Link
-  Link.java
-   *  href : String
+   *  Link.java
+*     href : String
 *     rel : String
 *   FileLinkListResource.java
 *     links : List<Link>
@@ -53,7 +53,7 @@ Y tiene los siguientes atributos y métodos:
 *   FileService.java
 *   FileServiceImpl.java
   Y tiene los siguientes atributos y métodos:
- *  fileService : FileService
+*   fileService : FileService
 *   showOptions() : ResponseEntity<?>
 *   getFilesJSON(String) : Map<String, Object>
 *   getFilesXML(String) : FileLinkListResource
@@ -61,8 +61,8 @@ Y tiene los siguientes atributos y métodos:
 3. NotificationRest.java
   Que utiliza:
   * FileService.java
-*   FileServiceImpl.java
-*   Notificaction.java
+*     FileServiceImpl.java
+*     Notificaction.java
 *     serialVersionUID : long
 *     subject : String
 *     message : String
@@ -86,14 +86,14 @@ Y tiene los siguientes atributos y métodos:
 *     setMessageId(String) : void
 *     getStatus() : String
 *     setStatus(String) : void
-*   NotificationRepositoryImpl.java
+*     NotificationRepositoryImpl.java
 *     notificationDB : Map<String, Notification>
 *     getNotifications() : List<Notification>
 *     getNotification(String) : Notification
 *     createNotification(String, String, String, List<String>, List<String>) : Notification
 *     updateNotification(String, Notification) : Notification
 *     addNotification(Notification) : void
-*   NotificationLinkListResource.java
+*     NotificationLinkListResource.java
 *     links : List<Link>
 *     notifications : List<Notification>
 *     getLinks() : List<Link>
@@ -101,19 +101,19 @@ Y tiene los siguientes atributos y métodos:
 *     addLink(Link) : void
 *     getNotifications() : List<Notification>
 *     setNotifications(List<Notification>) : void
-*   NotifcationServiceImpl.java
+*     NotifcationServiceImpl.java
 *     mailSender : MailSender
 *     notificationRepository : NotificationRepository
-*   logger : Logger
-*   notify(String, String, List<String>, List<String>) : Notification
-*   getNotifications() : List<Notification>
+*     logger : Logger
+*     notify(String, String, List<String>, List<String>) : Notification
+*     getNotifications() : List<Notification>
   Y tiene los siguientes atributos y métodos:
-  * logger : Logger
-*   notificationService : NotificationService
-*   showOptions() : ResponseEntity<?>
-*   getNotificationsJSON() : Map<String, Object>
-*   getNotificationsXML() : NotificactionLinkListResource
-*   notify(String, String, String, String) : ResponseEntity<?>
+*     logger : Logger
+*     notificationService : NotificationService
+*     showOptions() : ResponseEntity<?>
+*     getNotificationsJSON() : Map<String, Object>
+*     getNotificationsXML() : NotificactionLinkListResource
+*     notify(String, String, String, String) : ResponseEntity<?>
   
 4. UserRest.java
   Que utiliza:
@@ -124,7 +124,7 @@ Y tiene los siguientes atributos y métodos:
 *     indexJson() : Map<String, Object>
 *     indexXml() : Resource
   Y tiene los siguientes atributos y métodos:
-  * userService : UserSErvice
+*   userService : UserSErvice
 *   getUsersJSON() : Map<String, Object>
 *   getUsersXML() : UserLinkListResource
 *   getUserJSON(String) : Map<String, Object>
