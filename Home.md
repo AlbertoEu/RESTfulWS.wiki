@@ -136,25 +136,25 @@ Y tiene los siguientes atributos y métodos:
 *   userOptions(String) : ResponseEntity<Void>
   
 Librerías:
-JavaSE-1.8
-Dependencias de Maven
+* JavaSE-1.8
+* Dependencias de Maven
 
 Webcontainer:
-Se recomienda usar Tomcat
+* Se recomienda usar Tomcat
 
 Guías:
   
 a) Instalación
- 1.- Clonar repositorio
- 2.- Abrir projecto en un IDE
- 3.- Exportar proyecto como WAR
- 4.- Montar WAR en Webcontainer
- 5.- Hacer deploy de este
+ 1. Clonar repositorio
+ 2. Abrir projecto en un IDE
+ 3. Exportar proyecto como WAR
+ 4. Montar WAR en Webcontainer
+ 5. Hacer deploy de este
  
 b) Uso  
-  Se debe de acceder al puerto del localhost donde se haya ejecutado el web container (localhost:8080)
-  Después se debe de acceder al vínculo de la evidencia (http://localhost:8080/CS13304/Login)
-  Accediendo a la liga anterior, se debería de poder acceder al login de la aplicación, y eventualmente a todas las demás características
+1.   Se debe de acceder al puerto del localhost donde se haya ejecutado el web container (localhost:8080)
+2.   Después se debe de acceder al vínculo de la evidencia (http://localhost:8080/CS13304/Login)
+3.   Accediendo a la liga anterior, se debería de poder acceder al login de la aplicación, y eventualmente a todas las demás características
 
 c) Créditos  
   Alberto Eugenio Reyes Camacho
