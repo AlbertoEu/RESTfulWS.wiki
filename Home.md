@@ -44,10 +44,10 @@ Y tiene los siguientes atributos y métodos:
 *     fullPath : String
 *     sizeBytes : long
 *     _link : Link
-   *  Link.java
+  * Link.java
 *     href : String
 *     rel : String
-*   FileLinkListResource.java
+  * FileLinkListResource.java
 *     links : List<Link>
 *     files: List<File>
 *   FileService.java
